@@ -1,0 +1,1 @@
+![image](https://www.researchgate.net/figure/Some-sample-images-from-PlantVillage-dataset-a-Pepper-bell-bacterial-spot-b-Pepper_fig6_355234279)Welcome to the pepperbell_leaf_disease_detection_using_cnn wiki!
